@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой сайт</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-logo">Studio<span>Hub</span></a>
+        <nav class="site-nav">
+          <a href="#features">Разделы</a>
+          <a href="#projects">Проекты</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container">
+          <p class="hero-tag">HTML5 &amp; CSS3</p>
+          <h1 class="hero-title">Чистый старт для твоего веб-проекта</h1>
+          <p class="hero-text">
+            Базовая структура страницы с шапкой, сеткой карточек и формой обратной связи.
+            Легко менять цвета, тексты и блоки под любую задачу.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Смотреть проекты</a>
+            <a href="#contact" class="btn btn-ghost">Написать</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="section-title">Что внутри</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3>Адаптивность</h3>
+              <p>Flexbox и CSS Grid подстраиваются под десктоп, планшет и смартфон.</p>
+            </article>
+            <article class="card">
+              <h3>Переменные CSS</h3>
+              <p>Цвета и отступы вынесены в <code>:root</code> — вся тема меняется в одном месте.</p>
+            </article>
+            <article class="card">
+              <h3>Без зависимостей</h3>
+              <p>Работает офлайн прямо из папки в VS Code без сборки и серверов.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Примеры блоков</h2>
+          <div class="grid-2">
+            <article class="card project-card">
+              <span class="badge">Лендинг</span>
+              <h3>Проект №1</h3>
+              <p>Короткое описание идеи, стека или ссылки на демо.</p>
+            </article>
+            <article class="card project-card">
+              <span class="badge">Портфолио</span>
+              <h3>Проект №2</h3>
+              <p>Место под скриншот, трейлер или карточку релиза.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Контакты</h2>
+          <form class="contact-form" action="#" method="post">
+            <label class="field">
+              <span>Имя</span>
+              <input type="text" name="name" placeholder="Твоё имя" required />
+            </label>
+            <label class="field">
+              <span>Сообщение</span>
+              <textarea name="message" rows="4" placeholder="Расскажи о задаче..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Отправить</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 StudioHub</span>
+        <span>Сделано в VS Code</span>
+      </div>
+    </footer>
+  </body>
+</html>
